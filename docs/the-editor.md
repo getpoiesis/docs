@@ -193,12 +193,13 @@ and click the link.
 
 A web or email link looks like any other link in your text. Rest the pointer
 on one for a moment, or leave the caret in it, and a small card shows where it
-goes and that it opens in your browser (or your mail app).
+goes and that it opens in your browser (or your mail app). Click the link
+while writing and the card shows at once.
 
 - Click anywhere on the card to open the link.
 - Press `⌘↩` while the card shows to open it from the keyboard.
-- Press `Esc` to put the card away. It stays away for that link until you
-  move to another one.
+- Press `Esc` to put the card away. It comes back the next time you rest on
+  that link.
 
 **Preview** on the card shows the page's title and description. φ fetches
 them only when you press it, for that one link, and reads only the top of the
