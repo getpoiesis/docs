@@ -202,12 +202,13 @@ Mientras editas, mantén pulsada `⌘` y haz clic en el enlace.
 
 Un enlace web o de correo se ve como cualquier otro enlace del texto. Deja el
 puntero sobre él un momento, o el cursor dentro, y una pequeña tarjeta muestra
-adónde lleva y que se abre en tu navegador (o en tu app de correo).
+adónde lleva y que se abre en tu navegador (o en tu app de correo). Si haces
+clic en el enlace mientras escribes, la tarjeta aparece al instante.
 
 - Haz clic en cualquier parte de la tarjeta para abrir el enlace.
 - Pulsa `⌘↩` mientras se ve la tarjeta para abrirlo desde el teclado.
-- Pulsa `Esc` para quitar la tarjeta. No vuelve para ese enlace hasta que
-  pases a otro.
+- Pulsa `Esc` para quitar la tarjeta. Vuelve la próxima vez que dejes el
+  puntero sobre ese enlace.
 
 **Vista previa**, en la tarjeta, muestra el título y la descripción de la
 página. φ los busca solo cuando la pulsas, para ese enlace, y lee solo el

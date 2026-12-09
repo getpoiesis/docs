@@ -207,12 +207,13 @@ vous écrivez, maintenez `⌘` enfoncée et cliquez sur le lien.
 Un lien web ou e-mail ressemble à n’importe quel autre lien du texte. Laissez
 le pointeur dessus un instant, ou le curseur dedans, et une petite carte
 indique où il mène et qu’il s’ouvre dans votre navigateur (ou votre
-messagerie).
+messagerie). Cliquez sur le lien pendant que vous écrivez et la carte
+apparaît aussitôt.
 
 - Cliquez n’importe où sur la carte pour ouvrir le lien.
 - Appuyez sur `⌘↩` pendant que la carte est affichée pour l’ouvrir au clavier.
-- Appuyez sur `Échap` pour ranger la carte. Elle ne revient pas pour ce lien
-  tant que vous ne passez pas à un autre.
+- Appuyez sur `Échap` pour ranger la carte. Elle revient la prochaine fois
+  que vous laissez le pointeur sur ce lien.
 
 **Aperçu**, sur la carte, affiche le titre et la description de la page. φ
 les récupère seulement quand vous appuyez dessus, pour ce lien, et ne lit que
