@@ -198,6 +198,22 @@ para repasar un borrador sin escribir en él por descuido.
 En el modo lectura, basta con hacer clic en un enlace para seguirlo.
 Mientras editas, mantén pulsada `⌘` y haz clic en el enlace.
 
+## Enlaces web {#web-links}
+
+Un enlace web o de correo se ve como cualquier otro enlace del texto. Deja el
+puntero sobre él un momento, o el cursor dentro, y una pequeña tarjeta muestra
+adónde lleva y que se abre en tu navegador (o en tu app de correo).
+
+- Haz clic en cualquier parte de la tarjeta para abrir el enlace.
+- Pulsa `⌘↩` mientras se ve la tarjeta para abrirlo desde el teclado.
+- Pulsa `Esc` para quitar la tarjeta. No vuelve para ese enlace hasta que
+  pases a otro.
+
+**Vista previa**, en la tarjeta, muestra el título y la descripción de la
+página. φ los busca solo cuando la pulsas, para ese enlace, y lee solo el
+principio de la página: sin cookies ni imágenes. El diario y las páginas
+matinales nunca ofrecen vista previa.
+
 ## Ver también {#see-also}
 
 - [Formato y bloques](./formatting-and-blocks.md)

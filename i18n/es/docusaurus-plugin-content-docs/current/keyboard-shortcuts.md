@@ -90,6 +90,8 @@ Consulta [Formato y bloques](./formatting-and-blocks.md).
 | Seguir un enlace mientras escribes | Haz clic en él con `⌘` pulsada |
 | Abrir un documento enlazado al lado de este | Haz clic en él con `⌥⌘` pulsadas |
 | Seguir un enlace en el modo lectura | Haz clic en él (con `⌥` pulsada, se abre al lado) |
+| Abrir un enlace web mientras se ve su tarjeta | `⌘↩` |
+| Quitar la tarjeta de un enlace web | `Esc` |
 
 ## Formato {#formatting}
 

@@ -189,6 +189,22 @@ read a draft without typing in it by accident.
 In read mode, click a link to follow it. While you are editing, hold `⌘`
 and click the link.
 
+## Web links {#web-links}
+
+A web or email link looks like any other link in your text. Rest the pointer
+on one for a moment, or leave the caret in it, and a small card shows where it
+goes and that it opens in your browser (or your mail app).
+
+- Click anywhere on the card to open the link.
+- Press `⌘↩` while the card shows to open it from the keyboard.
+- Press `Esc` to put the card away. It stays away for that link until you
+  move to another one.
+
+**Preview** on the card shows the page's title and description. φ fetches
+them only when you press it, for that one link, and reads only the top of the
+page: no cookies, no pictures. The journal and Morning Pages never offer a
+preview.
+
 ## See also
 
 - [Formatting & blocks](./formatting-and-blocks.md)
