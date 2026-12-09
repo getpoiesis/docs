@@ -202,6 +202,23 @@ pratique pour relire un brouillon sans risquer d’y taper par mégarde.
 En mode lecture, il suffit de cliquer sur un lien pour le suivre. Pendant que
 vous écrivez, maintenez `⌘` enfoncée et cliquez sur le lien.
 
+## Liens web {#web-links}
+
+Un lien web ou e-mail ressemble à n’importe quel autre lien du texte. Laissez
+le pointeur dessus un instant, ou le curseur dedans, et une petite carte
+indique où il mène et qu’il s’ouvre dans votre navigateur (ou votre
+messagerie).
+
+- Cliquez n’importe où sur la carte pour ouvrir le lien.
+- Appuyez sur `⌘↩` pendant que la carte est affichée pour l’ouvrir au clavier.
+- Appuyez sur `Échap` pour ranger la carte. Elle ne revient pas pour ce lien
+  tant que vous ne passez pas à un autre.
+
+**Aperçu**, sur la carte, affiche le titre et la description de la page. φ
+les récupère seulement quand vous appuyez dessus, pour ce lien, et ne lit que
+le début de la page : ni cookies, ni images. Le journal et les Pages du matin
+ne proposent jamais d’aperçu.
+
 ## Voir aussi {#see-also}
 
 - [Mise en forme et blocs](./formatting-and-blocks.md)

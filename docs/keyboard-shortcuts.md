@@ -88,6 +88,8 @@ See [Formatting & blocks](./formatting-and-blocks.md).
 | Follow a link while writing | `⌘`-click it |
 | Open a linked document beside this one | `⌥⌘`-click it |
 | Follow a link in reading mode | Click it (`⌥`-click opens it beside) |
+| Open a web link while its card shows | `⌘↩` |
+| Put a web link's card away | `Esc` |
 
 ## Formatting
 

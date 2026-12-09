@@ -91,6 +91,8 @@ Voir [Mise en forme et blocs](./formatting-and-blocks.md).
 | Suivre un lien pendant que vous écrivez | Cliquez dessus en maintenant `⌘` |
 | Ouvrir un document lié à côté de celui-ci | Cliquez dessus en maintenant `⌥⌘` |
 | Suivre un lien en mode lecture | Cliquez dessus (avec `⌥`, il s’ouvre à côté) |
+| Ouvrir un lien web pendant que sa carte est affichée | `⌘↩` |
+| Ranger la carte d’un lien web | `Échap` |
 
 ## Mise en forme {#formatting}
 
